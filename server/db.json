@@ -1,0 +1,96 @@
+﻿{
+  "users": [],
+  "newsletterSubscribers": [],
+  "quizAttempts": [],
+  "news": [
+    {
+      "id": 1,
+      "tag": "JAMB Update",
+      "category": "JAMB",
+      "title": "JAMB Enables Portal for 2024 UTME/DE Correction of Data",
+      "desc": "The Joint Admissions and Matriculation Board (JAMB) has fully enabled its portal for the 2024 UTME and Direct Entry correction of data.",
+      "meta": "2 hours ago • 45 Comments"
+    },
+    {
+      "id": 2,
+      "tag": "Admission News",
+      "category": "Admissions",
+      "title": "UNILAG Releases 2024/2025 Post-UTME Admission Screening Results",
+      "desc": "The management of the University of Lagos (UNILAG) has released the results for the 2024/2025 academic session screening exercise.",
+      "meta": "5 hours ago • 128 Comments"
+    },
+    {
+      "id": 3,
+      "tag": "Education Policy",
+      "category": "All",
+      "title": "FG Announces New Loan Scheme for Federal University Students",
+      "desc": "The Federal Government has launched the new Student Loan Scheme aimed at supporting indigent students across federal institutions.",
+      "meta": "1 day ago • 312 Comments"
+    },
+    {
+      "id": 4,
+      "tag": "Union News",
+      "category": "All",
+      "title": "ASUU Threatens Strike Over Unmet Demands",
+      "desc": "The Academic Staff Union of Universities (ASUU) has issued a fresh warning to the Federal Government regarding unimplemented agreements.",
+      "meta": "2 days ago • 567 Comments"
+    }
+  ],
+  "institutions": [
+    {
+      "id": 1,
+      "initials": "UL",
+      "name": "University of Lagos (UNILAG)",
+      "location": "Akoka, Lagos",
+      "type": "Federal",
+      "cutoff": "200",
+      "courses": "85"
+    },
+    {
+      "id": 2,
+      "initials": "CU",
+      "name": "Covenant University",
+      "location": "Ota, Ogun State",
+      "type": "Private",
+      "cutoff": "180",
+      "courses": "45"
+    },
+    {
+      "id": 3,
+      "initials": "OA",
+      "name": "Obafemi Awolowo University (OAU)",
+      "location": "Ile-Ife, Osun State",
+      "type": "Federal",
+      "cutoff": "200",
+      "courses": "92"
+    },
+    {
+      "id": 4,
+      "initials": "LS",
+      "name": "Lagos State University (LASU)",
+      "location": "Ojo, Lagos",
+      "type": "State",
+      "cutoff": "190",
+      "courses": "78"
+    },
+    {
+      "id": 5,
+      "initials": "UI",
+      "name": "University of Ilorin (UNILORIN)",
+      "location": "Ilorin, Kwara State",
+      "type": "Federal",
+      "cutoff": "180",
+      "courses": "90"
+    },
+    {
+      "id": 6,
+      "initials": "AB",
+      "name": "Ahmadu Bello University (ABU)",
+      "location": "Zaria, Kaduna",
+      "type": "Federal",
+      "cutoff": "180",
+      "courses": "110"
+    }
+  ]
+}
+
